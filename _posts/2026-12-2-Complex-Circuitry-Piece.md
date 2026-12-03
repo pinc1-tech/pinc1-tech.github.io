@@ -33,4 +33,4 @@ For my song, I used: https://github.com/hibit-dev/buzzer/blob/master/src/songs/l
 
 
 
-One tip I would give to past me before starting this project is to look at the image of the stitch. Once you see w
+
