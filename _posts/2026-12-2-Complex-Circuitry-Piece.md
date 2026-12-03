@@ -15,10 +15,13 @@ For my final project, I have two pieces that share the same Arduino board. There
 and constructing it, I decided to code for both pieces for this week and will actually construct both pieces for next
 week. I found this structure to be more suitable for my project. 
 
-![Baby Seal](https://pinc1-tech.github.io/assets/img/IMG_3172.jpeg)
+![Baby Seal](https://pinc1-tech.github.io/assets/img/IMG_3917.jpeg)
  
 
-![Baby Seal](https://pinc1-tech.github.io/assets/img/IMG_3173.jpeg)
+![Baby Seal](https://pinc1-tech.github.io/assets/img/IMG_3918.jpeg)
+
+
+![Baby Seal](https://pinc1-tech.github.io/assets/img/IMG_4072.jpeg)
 
 
 
