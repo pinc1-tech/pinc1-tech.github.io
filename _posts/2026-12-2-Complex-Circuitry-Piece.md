@@ -28,7 +28,7 @@ week. I found this structure to be more suitable for my project.
 One tip I would give to my past self would be to pace my work more, instead of cramming it in a few days. Another tip I would give
 myself is to try the code in little bits instead of doing it all at once. 
 
-For my song, I used: [livin_on_a_prayer] (https://github.com/hibit-dev/buzzer/blob/master/src/songs/living_on_a_prayer/living_on_a_prayer.ino)
+For my song, I used: (https://github.com/hibit-dev/buzzer/blob/master/src/songs/living_on_a_prayer/living_on_a_prayer.ino)
 
 
 
