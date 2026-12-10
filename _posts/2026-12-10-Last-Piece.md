@@ -1,13 +1,9 @@
-Your Project Collection Piece Deliverables communicate all of the work that you did to design and implement your e-textiles course projects. This is the third of 3.
+## Flashy Wristband 
 
-Details
-Bring your Project Piece to class so that you can present it!
+This wristband has simultaneous but different light patterns on 4 LEDES that are controlled by a temperature sensor. As the temperature rises, the LED lights flash faster. I was motivated to make this piece because I enjoy flashing lights, especially at parties and raves. 
 
-Also, make a website post for your last [circuitry] Project Collection Piece, including:
+For the flashy wristband, I used felt, conductive thread, embroidery floss, snaps, LEDs, a temperature sensor, jewels, the LilyPad, and a battery. 
 
-Project Collection Piece title, description, and motivation
-Comprehensive materials list for this Piece
-Photo/Screenshot of your revised paper prototype of this Piece:
 Focus on the components and how they're connected in the circuit
 Must be legible! Digital images work well, but will need to be printed out to ensure all pieces fit together as desired.
 Will need to be a .JPG, .PNG, .GIF, etc in order to appear on your course website.
@@ -15,24 +11,4 @@ Should look professional/polished.
 1 Photo of your alligator prototype working for this Piece
 Photo of at least 2 states of your working Piece (or video or gif) --> show what it looks like when it works
 Should look professional/polished.
-2 tips to your past self
-Citations of any resources used
-Programming Deliverables
-Your code (if any), submitted to Moodle
-A post to your Course Website with the appropriate content, satisfying the constraints specified above.
-Grading
-This assignment will be graded on a scale of 8 points:
-
-Code (if any) submitted to Moodle
-Project Piece meets Project constraints (see Project Proposal).
-Creativity.
-Complexity.
-Title, Description is convincing & motivating.
-Materials list is comprehensive
-Paper prototype correctness, legibility
-Photo of alligator prototype working
-Photos of 2+ stages of Project Piece working
-2 tips to your past self
-Citations of any resources used
-Post on your Course/Project Website.
-You will revise this blog post and project for the final submission and Project Show.
+One tip I would give to my past self would be to work more slowly and make neat stitches, especially with the conductive thread, as it is easy to tangle. Another tip I would give to my past self would be to let the felt sit for a few minutes when I use glue because otherwise it is easy to fall off. 
