@@ -24,6 +24,11 @@ week. I found this structure to be more suitable for my project.
 ![Baby Seal](https://pinc1-tech.github.io/assets/img/IMG_4072.jpeg)
 
 
+![Baby Seal](https://pinc1-tech.github.io/assets/img/unnamed-14.jpg)
+
+ 
+![Baby Seal](https://pinc1-tech.github.io/assets/img/unnamed-15.jpg)
+
 
 One tip I would give to my past self would be to pace my work more, instead of cramming it in a few days. Another tip I would give
 myself is to try the code in little bits instead of doing it all at once. 
