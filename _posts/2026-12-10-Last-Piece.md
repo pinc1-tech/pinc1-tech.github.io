@@ -6,9 +6,7 @@ For the flashy wristband, I used felt, conductive thread, embroidery floss, snap
 
 ![Baby Seal](https://pinc1-tech.github.io/assets/img/unnamed-10.jpg)
  
-
 ![Baby Seal](https://pinc1-tech.github.io/assets/img/unnamed-11.jpg)
-
 
 ![Baby Seal](https://pinc1-tech.github.io/assets/img/IMG_4072.jpeg)
 
