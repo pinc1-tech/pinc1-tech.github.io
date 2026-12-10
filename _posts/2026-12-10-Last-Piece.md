@@ -4,6 +4,7 @@ This wristband has simultaneous but different light patterns on 4 LEDES that are
 
 For the flashy wristband, I used felt, conductive thread, embroidery floss, snaps, LEDs, a temperature sensor, jewels, the LilyPad, and a battery. 
 
+assets/img/unnamed-10.jpg
 Focus on the components and how they're connected in the circuit
 Must be legible! Digital images work well, but will need to be printed out to ensure all pieces fit together as desired.
 Will need to be a .JPG, .PNG, .GIF, etc in order to appear on your course website.
