@@ -18,7 +18,7 @@ at first, especially as the concepts became more and more challenging. However, 
 little tasks, I was always able to accomplish it. As a result, I became more confident in myself. It was very cool to learn
 about Arduino and coding language. 
 
-![Baby Seal](https://pinc1-tech.github.io/assets/img/E-textiles.pdf)
+![Baby Seal](https://pinc1-tech.github.io/assets/img/ E-textiles.pdf)
  
 ## Demonstration Pitch:
 Hello everyone, my name is Mia Pinc and my project is called Party Gear. 
