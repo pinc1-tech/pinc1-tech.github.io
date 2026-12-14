@@ -1,5 +1,7 @@
 # Party Gear
 
+
+
 ## Description:
 For my collection, I made a hat, wristband, and glove that enhances the party experience. 
 The hat lights up when the "PARTY" tab is attached to it, the glove plays a song and lights up when a button is 
@@ -37,7 +39,9 @@ the negative charges, focusing on the LEDs first, etc, really helped me get it d
 
 ## Blogposts
 [Party Hat](https://pinc1-tech.github.io/2026-11-19-Simple-Circuits-Piece/)
+
 [Festive Glove](https://pinc1-tech.github.io/2026-12-02-Complex-Circuitry-Piece/)
+
 [Flashy Wristband](https://pinc1-tech.github.io/2026-12-10-Last-Piece/)
 
 
