@@ -35,6 +35,12 @@ By doing this project, I learned that taking things one manageable step at a tim
 things. While my project was daunting at first, separating it into tiny steps such as coding one behavior, sewing only 
 the negative charges, focusing on the LEDs first, etc, really helped me get it done. 
 
+## Blogposts
+[Party Hat](https://pinc1-tech.github.io/2026-11-19-Simple-Circuits-Piece/)
+[Festive Glove](https://pinc1-tech.github.io/2026-12-02-Complex-Circuitry-Piece/)
+[Flashy Wristband](https://pinc1-tech.github.io/2026-12-10-Last-Piece/)
 
-Links to the 3 revised Blog Posts for each Project Collection piece (if you significantly changed from your earlier prototype in circuitry or layout, revise the earlier post!)
-Citations of any resources used
+
+## Citations:
+For my song, I used: [Livin' on a Prayer](https://github.com/hibit-dev/buzzer/blob/master/src/songs/living_on_a_prayer/living_on_a_prayer.ino)
+I also used AI for my Final Project Proposal image. 
