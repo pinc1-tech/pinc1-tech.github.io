@@ -1,9 +1,10 @@
+# Final Project #2 
+  
+
+---
 
 
-## Final Project #2
-
-### Festive Glove
-
+## Festive Glove
 
 The second piece of my project is called the Festive Glove. When you press a button and cover a light sensor on the glove, a song,
 Livin' on a Prayer by Bon Jovi starts playing and 4 LEDs turn on. I created this glove because I love to party and I feel like
