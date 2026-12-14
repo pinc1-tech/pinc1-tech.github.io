@@ -1,4 +1,10 @@
-## Flashy Wristband 
+# Final Project #3
+  
+
+---
+
+
+## Flashy Wristband
 
 This wristband has simultaneous but different light patterns on 4 LEDES that are controlled by a temperature sensor. As the temperature rises, the LED lights flash faster. I was motivated to make this piece because I enjoy flashing lights, especially at parties and raves. 
 
