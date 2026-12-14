@@ -46,5 +46,5 @@ the negative charges, focusing on the LEDs first, etc, really helped me get it d
 
 
 ## Citations:
-For my song, I used: [Livin' on a Prayer](https://github.com/hibit-dev/buzzer/blob/master/src/songs/living_on_a_prayer/living_on_a_prayer.ino)
+For my song, I used: [Livin' on a Prayer](https://github.com/hibit-dev/buzzer/blob/master/src/songs/living_on_a_prayer/living_on_a_prayer.ino).
 I also used AI for my Final Project Proposal image. 
