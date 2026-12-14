@@ -19,5 +19,5 @@ Here are my pictures of my paper protoype, alligator protoype, and two states of
 
 ![Babt Seal](https://pinc1-tech.github.io/assets/img/25.jpg)
 ![Babt Seal](https://pinc1-tech.github.io/assets/img/26.jpg)
-![Babt Seal](https://pinc1-tech.github.io/assets/img/27.jpg)
+![Babt Seal](https://pinc1-tech.github.io/assets/img/unnamed-17.jpg)
 ![Babt Seal](https://pinc1-tech.github.io/assets/img/28.png)
