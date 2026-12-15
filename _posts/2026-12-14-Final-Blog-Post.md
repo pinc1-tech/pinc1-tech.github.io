@@ -4,6 +4,7 @@
 --
 
 
+
 ## Description:
 For my collection, I made a hat, wristband, and glove that enhances the party experience. 
 The hat lights up when the "PARTY" tab is attached to it, the glove plays a song and lights up when a button is 
